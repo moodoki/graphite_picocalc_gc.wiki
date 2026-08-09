@@ -1,0 +1,33 @@
+# Navigation
+
+- [Home](Home.md)
+- Getting started
+  - [Build and flash](Getting-Started-Build-and-Flash.md)
+  - [First steps](Getting-Started-First-Steps.md)
+- Guide
+  - [1. Basic calculations](Guide-01-Basic-Calculations.md)
+  - [2. Variables and storage](Guide-02-Variables-and-Storage.md)
+  - [3. Functions and the catalog](Guide-03-Functions-and-Catalog.md)
+  - [4. Graphing](Guide-04-Graphing.md)
+  - [5. Window and zoom](Guide-05-Window-and-Zoom.md)
+  - [6. Tracing and the CALC menu](Guide-06-Tracing-and-Calc-Menu.md)
+  - [7. Tables](Guide-07-Tables.md)
+  - [8. Parametric, polar, and sequence modes](Guide-08-Parametric-Polar-Sequence.md)
+  - [9. Split screen](Guide-09-Split-Screen.md)
+  - [10. Lists](Guide-10-Lists.md)
+  - [11. Statistics](Guide-11-Statistics.md)
+  - [12. Distributions and inference](Guide-12-Distributions-and-Inference.md)
+  - [13. Matrices](Guide-13-Matrices.md)
+  - [14. Complex numbers](Guide-14-Complex-Numbers.md)
+  - [15. Programming](Guide-15-Programming.md)
+- How it works
+  - [Overview](Internals-Index.md)
+  - [13. What went wrong](Internals-13-What-Went-Wrong.md)
+- Reference
+  - [Function catalog](Reference-Function-Catalog.md)
+  - [Key reference](Reference-Key-Reference.md)
+  - [Syntax reference](Reference-Syntax-Reference.md)
+  - [Error messages](Reference-Error-Messages.md)
+- About
+  - [Hardware](About-Hardware.md)
+  - [License](About-License.md)
