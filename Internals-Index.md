@@ -20,7 +20,7 @@ limits decided most of the design, and they are stated wherever they did.
 
 Written:
 
-- [13. What went wrong](Internals-13-What-Went-Wrong.md) — four real bugs, start to
+- [13. What went wrong](Internals-13-What-Went-Wrong) — four real bugs, start to
   finish, including the wrong explanations
 
 Planned, in this order:

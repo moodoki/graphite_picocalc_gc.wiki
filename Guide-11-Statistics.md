@@ -1,6 +1,6 @@
 # 11. Statistics
 
-Statistics work on [lists](Guide-10-Lists.md). Get your data into `l1`–`l6` or a
+Statistics work on [lists](Guide-10-Lists). Get your data into `l1`–`l6` or a
 named list first, then type **`stats`** (or `stat`) on the home screen.
 
 ## The stats screen
@@ -84,6 +84,6 @@ default $\pm 10$ window, so a scatter plot that appears blank usually just needs
 ## Related
 
 - Probability distributions and hypothesis tests:
-  [Distributions and inference](Guide-12-Distributions-and-Inference.md)
-- The underlying list operations: [Lists](Guide-10-Lists.md)
-- Function signatures: [Function catalog](Reference-Function-Catalog.md)
+  [Distributions and inference](Guide-12-Distributions-and-Inference)
+- The underlying list operations: [Lists](Guide-10-Lists)
+- Function signatures: [Function catalog](Reference-Function-Catalog)

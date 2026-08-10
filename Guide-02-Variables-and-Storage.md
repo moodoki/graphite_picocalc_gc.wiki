@@ -74,13 +74,13 @@ storage and their own editors:
 {1,2}->costs
 ```
 
-See [Lists](Guide-10-Lists.md) and [Matrices](Guide-13-Matrices.md).
+See [Lists](Guide-10-Lists) and [Matrices](Guide-13-Matrices).
 
 ## Constants
 
 `pi` and `e` are built in. Scientific and unit constants are available through
 `convert` and the constants catalog — see
-[Functions and the catalog](Guide-03-Functions-and-Catalog.md).
+[Functions and the catalog](Guide-03-Functions-and-Catalog).
 
 Remember that `e` alone is Euler's number, but `e` inside a numeric literal is
 exponent notation: `1e10` is $10^{10}$, a single number, not `1 * e * 10`.

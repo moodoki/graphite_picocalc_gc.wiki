@@ -1,7 +1,7 @@
 # 10. Lists
 
 A list is a sequence of numbers you can compute with as a unit. Lists are the
-input to everything in [Statistics](Guide-11-Statistics.md), and useful on their own
+input to everything in [Statistics](Guide-11-Statistics), and useful on their own
 for applying a formula to many values at once.
 
 ## The six built-in lists
@@ -121,4 +121,4 @@ allowed.
 ## Lists and matrices
 
 `list2mat(l1,l2)` builds a matrix whose columns are those lists;
-`mat2list([A],l1)` goes the other way. See [Matrices](Guide-13-Matrices.md).
+`mat2list([A],l1)` goes the other way. See [Matrices](Guide-13-Matrices).

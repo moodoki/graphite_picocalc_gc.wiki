@@ -12,7 +12,7 @@ ncr(5,2)                   10
 
 The full list lives in two places that cannot disagree, because they are the
 same table: the on-device help browser and the
-[Function catalog](Reference-Function-Catalog.md) page on this site. Both
+[Function catalog](Reference-Function-Catalog) page on this site. Both
 are generated from the table the expression parser registers from, so a
 function that appears in either is a function the calculator accepts.
 
@@ -35,16 +35,16 @@ explicitly.
 **Numeric helpers** — `round`, `min`, `max`, `rand`.
 
 **Lists** — `sum`, `prod`, `length`, `mean`, `median`, `stdev`, `sort_asc`,
-`sort_desc`, `cumsum`, `delta_list`, `seq`, `range`. See [Lists](Guide-10-Lists.md).
+`sort_desc`, `cumsum`, `delta_list`, `seq`, `range`. See [Lists](Guide-10-Lists).
 
 **Distributions** — `normal_*`, `t_*`, `chisq_*`, `f_*`, `binomial_*`,
 `poisson_*`, `geometric_*`, each with density/mass, cumulative and (for the
 continuous ones) inverse variants. See
-[Distributions and inference](Guide-12-Distributions-and-Inference.md).
+[Distributions and inference](Guide-12-Distributions-and-Inference).
 
 **Matrices** — `det`, `inverse`, `transpose`, `rref`, `ref`, `rank`,
 `identity`, `augment`, `dim`, `eigenvals`, `eig`, `eigenvec`. See
-[Matrices](Guide-13-Matrices.md).
+[Matrices](Guide-13-Matrices).
 
 **Vectors** — `dot`, `cross`, `norm`.
 
@@ -94,4 +94,4 @@ Common causes, roughly in order of likelihood:
 - **Angle mode**, as above.
 - **Number mode.** In REAL mode, an expression whose answer is not real
   reports `Non-real result` rather than returning `NaN`. See
-  [Complex numbers](Guide-14-Complex-Numbers.md).
+  [Complex numbers](Guide-14-Complex-Numbers).

@@ -67,7 +67,7 @@ A root is written back to both **`x`** and **`ans`**, so you can use it
 immediately in the next calculation without copying digits off the screen.
 
 That also means finding a root overwrites whatever was in `x` — see
-[Variables and storage](Guide-02-Variables-and-Storage.md).
+[Variables and storage](Guide-02-Variables-and-Storage).
 
 ## Trace versus CALC
 

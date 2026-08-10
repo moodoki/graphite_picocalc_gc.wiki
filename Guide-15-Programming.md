@@ -26,12 +26,12 @@ program otherwise would:
   ```
 
 - **Element-wise list arithmetic** applies a formula to a whole dataset at once
-  — see [Lists](Guide-10-Lists.md).
+  — see [Lists](Guide-10-Lists).
 - **Sequence graph mode** evaluates recurrences, including ones that refer to
   their own earlier terms, which covers iterative calculations. See
-  [Parametric, polar and sequence](Guide-08-Parametric-Polar-Sequence.md).
+  [Parametric, polar and sequence](Guide-08-Parametric-Polar-Sequence).
 - **Regression Store-to** writes a fitted model into a Y= slot as a working
-  expression — see [Statistics](Guide-11-Statistics.md).
+  expression — see [Statistics](Guide-11-Statistics).
 - **The CAS** does symbolic manipulation directly, so some things you would
   otherwise write a program for do not need one.
 

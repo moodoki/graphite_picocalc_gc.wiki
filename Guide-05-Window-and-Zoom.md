@@ -60,7 +60,7 @@ correction to whatever you currently have.
 
 `Z` (ZoomStat) sizes the window to your active stat plots rather than to your
 functions. It is the counterpart of ZoomFit for data. See
-[Statistics](Guide-11-Statistics.md).
+[Statistics](Guide-11-Statistics).
 
 ## Persistence
 

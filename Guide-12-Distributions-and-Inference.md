@@ -84,10 +84,10 @@ t_inv(0.975, 20)                   2.085963447
 ```
 
 Signatures for all of them are in the
-[Function catalog](Reference-Function-Catalog.md), which is generated from
+[Function catalog](Reference-Function-Catalog), which is generated from
 the same table the parser uses.
 
 ## Related
 
-- Getting data into lists: [Lists](Guide-10-Lists.md)
-- Descriptive statistics and regression: [Statistics](Guide-11-Statistics.md)
+- Getting data into lists: [Lists](Guide-10-Lists)
+- Descriptive statistics and regression: [Statistics](Guide-11-Statistics)

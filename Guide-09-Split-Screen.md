@@ -45,7 +45,7 @@ Finding where a function crosses a particular value:
    values.
 4. If you want the crossing precisely rather than bracketed, use CALC's **zero**
    on the full-screen graph — see
-   [Tracing and the CALC menu](Guide-06-Tracing-and-Calc-Menu.md).
+   [Tracing and the CALC menu](Guide-06-Tracing-and-Calc-Menu).
 
 Step 4 is worth remembering. The split screen is good at showing you *where* to
 look; CALC is what gives you the answer.

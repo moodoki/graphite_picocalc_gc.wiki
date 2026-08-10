@@ -104,6 +104,6 @@ its own — `e` alone is $2.718\ldots$, while `1e10` is a single numeric literal
 
 ## What next
 
-- Storing results into variables: [Variables and storage](Guide-02-Variables-and-Storage.md)
-- The functions you can call: [Functions and the catalog](Guide-03-Functions-and-Catalog.md)
-- Full syntax notes: [Syntax reference](Reference-Syntax-Reference.md)
+- Storing results into variables: [Variables and storage](Guide-02-Variables-and-Storage)
+- The functions you can call: [Functions and the catalog](Guide-03-Functions-and-Catalog)
+- Full syntax notes: [Syntax reference](Reference-Syntax-Reference)

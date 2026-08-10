@@ -89,7 +89,7 @@ expression parser uses, so it always matches the firmware you are running.
 
 ## Where next
 
-- [Basic calculations](Guide-01-Basic-Calculations.md) — the home screen in
+- [Basic calculations](Guide-01-Basic-Calculations) — the home screen in
   full
-- [Graphing](Guide-04-Graphing.md) — the Y= editor, colours, shading
-- [Function catalog](Reference-Function-Catalog.md) — everything you can call
+- [Graphing](Guide-04-Graphing) — the Y= editor, colours, shading
+- [Function catalog](Reference-Function-Catalog) — everything you can call

@@ -59,7 +59,7 @@ near the origin; a step of 1 suits integer-valued problems.
 The split screen (`Alt+F5`) shows both at once with the trace cursor and the
 selected table row kept in sync — moving one moves the other. That is often the
 fastest way to connect a feature you can see to the numbers behind it. See
-[Split screen](Guide-09-Split-Screen.md).
+[Split screen](Guide-09-Split-Screen).
 
 ## Undefined values
 

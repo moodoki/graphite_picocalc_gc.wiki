@@ -60,6 +60,6 @@ bootloader" -> ENTER**.
 
 ## Next
 
-Continue to [First steps](Getting-Started-First-Steps.md) once the firmware is flashed.
+Continue to [First steps](Getting-Started-First-Steps) once the firmware is flashed.
 For detailed toolchain troubleshooting, see the main repository's
 `docs/dev-environment.md`.

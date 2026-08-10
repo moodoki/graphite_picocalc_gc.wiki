@@ -73,6 +73,6 @@ that degrades correctly to the real case.
 
 ## Related
 
-- Which functions accept what: [Function catalog](Reference-Function-Catalog.md)
-- Complex matrices: [Matrices](Guide-13-Matrices.md)
-- Exact-form display: [Basic calculations](Guide-01-Basic-Calculations.md)
+- Which functions accept what: [Function catalog](Reference-Function-Catalog)
+- Complex matrices: [Matrices](Guide-13-Matrices)
+- Exact-form display: [Basic calculations](Guide-01-Basic-Calculations)

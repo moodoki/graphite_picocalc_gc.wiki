@@ -17,7 +17,7 @@ Grouped by what you were probably doing.
 
 - **Case.** Everything is lowercase. `SIN(0)`, `Pi`, `L1` are all errors.
 - **Wrong argument count.** Check the
-  [Function catalog](Reference-Function-Catalog.md) — `round` takes two arguments, `seq`
+  [Function catalog](Reference-Function-Catalog) — `round` takes two arguments, `seq`
   takes five.
 - **Unbalanced parentheses.**
 - **A bare `i`** in REAL mode. The imaginary unit is only bound in `a+bi` and
@@ -39,7 +39,7 @@ usual way around it.
 
 **`Non-real result` is a mode message, not a mistake.** `sqrt(-4)` is refused in
 REAL mode and answers `2i` in `a+bi` mode. Switch on the MODE screen (`F3`),
-Number row. See [Complex numbers](Guide-14-Complex-Numbers.md).
+Number row. See [Complex numbers](Guide-14-Complex-Numbers).
 
 The `Undefined …` family comes from graph analysis. They mean the analysis
 cannot proceed, usually because the interval you gave contains a point where the

@@ -38,14 +38,14 @@ a power cycle.
 
 | | |
 |---|---|
-| Not flashed yet | [Build and flash](Getting-Started-Build-and-Flash.md) |
-| Just flashed it | [First steps](Getting-Started-First-Steps.md) |
-| Looking for a function | [Function catalog](Reference-Function-Catalog.md) |
-| Looking for a key | [Key reference](Reference-Key-Reference.md) |
-| Syntax question | [Syntax reference](Reference-Syntax-Reference.md) |
+| Not flashed yet | [Build and flash](Getting-Started-Build-and-Flash) |
+| Just flashed it | [First steps](Getting-Started-First-Steps) |
+| Looking for a function | [Function catalog](Reference-Function-Catalog) |
+| Looking for a key | [Key reference](Reference-Key-Reference) |
+| Syntax question | [Syntax reference](Reference-Syntax-Reference) |
 
 The guide chapters work through each area in turn, starting with
-[Basic calculations](Guide-01-Basic-Calculations.md).
+[Basic calculations](Guide-01-Basic-Calculations).
 
 ## On the device itself
 
@@ -60,7 +60,7 @@ The three reference pages on this site are generated from that same source.
 
 The calculator is feature-complete as a graphing calculator and has a working
 CAS. Programming — an app framework with MicroPython — is planned and not yet
-started, which is why [chapter 15](Guide-15-Programming.md) is a placeholder.
+started, which is why [chapter 15](Guide-15-Programming) is a placeholder.
 
 ## Found a bug, or want something?
 
@@ -85,7 +85,7 @@ architecture and hardware bring-up notes — lives in the repository's `docs/`
 tree and is not republished here.
 
 One exception, because it is written to be read rather than referred to:
-[How it works](Internals-Index.md), a study guide to the algorithms behind the
+[How it works](Internals-Index), a study guide to the algorithms behind the
 calculator. Its first chapter,
-[What went wrong](Internals-13-What-Went-Wrong.md), walks through four real
+[What went wrong](Internals-13-What-Went-Wrong), walks through four real
 bugs from symptom to cause.

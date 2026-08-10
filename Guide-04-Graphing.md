@@ -2,7 +2,7 @@
 
 This chapter covers function mode — plotting $y = f(x)$. Parametric, polar and
 sequence modes are in
-[Parametric, polar and sequence](Guide-08-Parametric-Polar-Sequence.md), and they
+[Parametric, polar and sequence](Guide-08-Parametric-Polar-Sequence), and they
 share everything here except the editor and the independent variable.
 
 ## The Y= editor
@@ -68,8 +68,8 @@ when several are on screen.
 | `F1` | Back to the editor |
 | `F2` | Window settings |
 
-Tracing and CALC are in [Tracing and the CALC menu](Guide-06-Tracing-and-Calc-Menu.md).
-Setting the visible region is in [Window and zoom](Guide-05-Window-and-Zoom.md).
+Tracing and CALC are in [Tracing and the CALC menu](Guide-06-Tracing-and-Calc-Menu).
+Setting the visible region is in [Window and zoom](Guide-05-Window-and-Zoom).
 
 ## A note on `x`
 

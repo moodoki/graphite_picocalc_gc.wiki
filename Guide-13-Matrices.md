@@ -85,7 +85,7 @@ as the columns of a matrix.
 
 Complex spectra are supported — a rotation matrix has complex eigenvalues, and
 in `a+bi` number mode you will see them rather than an error. See
-[Complex numbers](Guide-14-Complex-Numbers.md).
+[Complex numbers](Guide-14-Complex-Numbers).
 
 ## Lists and matrices
 
