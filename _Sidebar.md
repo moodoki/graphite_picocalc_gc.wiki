@@ -19,7 +19,8 @@
   - [12. Distributions and inference](Guide-12-Distributions-and-Inference)
   - [13. Matrices](Guide-13-Matrices)
   - [14. Complex numbers](Guide-14-Complex-Numbers)
-  - [15. Programming](Guide-15-Programming)
+  - [15. Apps and programming](Guide-15-Programming)
+  - [16. Writing MicroPython scripts](Guide-16-Micropython)
 - How it works
   - [Overview](Internals-Index)
   - [13. What went wrong](Internals-13-What-Went-Wrong)
